@@ -1,0 +1,30 @@
+[
+    {
+        "description": "100000",
+        "category": "Food",
+        "amount": 8516100.0,
+        "type": "expense",
+        "date": "2025-09-26"
+    },
+    {
+        "description": "545126",
+        "category": "Savings",
+        "amount": 49131211.0,
+        "type": "expense",
+        "date": "2025-09-26"
+    },
+    {
+        "description": "555525",
+        "category": "Transport",
+        "amount": 1214011.0,
+        "type": "income",
+        "date": "2025-09-26"
+    },
+    {
+        "description": "15000",
+        "category": "Food",
+        "amount": 6451411.0,
+        "type": "income",
+        "date": "2025-09-26"
+    }
+]
